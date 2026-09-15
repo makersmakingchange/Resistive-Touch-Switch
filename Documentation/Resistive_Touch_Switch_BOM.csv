@@ -1,0 +1,58 @@
+﻿Device:,Resistive Touch Switch,,,,,,,,,,,,,
+Version:, V1.0.1,,,,,,,,,,,,,
+Last Updated:,2026-09-15,,,,,,,,,,,,,
+,,,,,,,,,Total filament (g),,Unit Cost,Total Estimated Cost,Build Cost,
+,,,,,,,,,50.6,, $40.98 , $70.40 ,,
+ID,Commercial Parts,,,,,,,,,, $32.31 , $32.13 ,,
+,Part,Description,Manufacturer,MPN,Supplier,Supplier PN,QTY / Device,QTY / PKG,PKGs,$/ PKG,$ / Device,Total Estimated Cost,,Link
+C1,Capacitor - 470 pF,CAP CER 470PF 100V NP0 RADIAL,KEMET,C315C471J1G5TA,Digikey,399-4182-ND,1,1,1, $0.76 , $0.76 , $0.76 ,,https://www.digikey.ca/en/products/detail/kemet/C315C471J1G5TA/817958 
+C2,Capacitor - 1 uF,CAP CER 1UF 50V X7R RADIAL,KEMET,C330C105K5R5TA7303,Digikey,399-13923-1-ND,1,1,1, $2.51 , $2.51 , $2.51 ,,https://www.digikey.ca/en/products/detail/kemet/C330C105K5R5TA7303/6562334 
+TR,Transistor,TRANS NPN 40V 0.2A TO-92-3,onsemi,2N3904TFR,Digikey,2N3904D26ZCT-ND,3,1,3, $0.46 , $1.38 , $1.38 ,,https://www.digikey.ca/en/products/detail/onsemi/2N3904TFR/458921 
+K2,Relay,RELAY GENERAL PURPOSE DPDT 2A 5V,KEMET,EC2-5NJ,Digikey,399-EC2-5NJ-ND,1,1,1, $3.68 , $3.68 , $3.68 ,,https://www.digikey.ca/en/products/detail/kemet/EC2-5NJ/18172578 
+J1,Stereo Jack,CONN JACK STEREO 3.5MM R/A,CUI INC,SJ1-3535NG,Digikey,CP1-3535NG-ND,1,1,1, $2.41 , $2.41 , $2.41 ,,https://www.digikey.ca/en/products/detail/same-sky-formerly-cui-devices/SJ1-3535NG/738699 
+D1,Diode,DIODE GEN PURP 1KV 1A DO41,Micro Commercial Co,1N4007-TP,Digikey,1N4007-TPMSCT-ND,1,1,1, $0.36 , $0.36 , $0.36 ,,https://www.digikey.ca/en/products/detail/mcc-micro-commercial-components/1N4007-TP/773644 
+S1,Switch - Slide,SWITCH SLIDE SPDT 200MA 30V,E-Switch,EG1218,Digikey,EG1903-ND,1,1,1, $1.07 , $1.07 , $1.07 ,,https://www.digikey.ca/en/products/detail/e-switch/EG1218/101726 
+R2,Resistor - 4.7M,RES 4.7M OHM 1/4W 5% AXIAL,Stackpole Electronics Inc,CF14JT4M70,Digikey,"	CF14JT4M70CT-ND",1,1,1, $0.16 , $0.16 , $0.16 ,,https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/CF14JT4M70/1741430 
+R1,Resistor - 10K,RES 10K OHM 1/4W 5% AXIAL,Stackpole Electronics Inc,CF14JT10K0,Digikey,CF14JT10K0CT-ND,1,1,1, $0.10 , $0.16 , $0.10 ,,https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/CF14JT10K0/1741265 
+R3,Resistor - 220K,RES 220K OHM 1/4W 5% AXIAL,Stackpole Electronics Inc,CF14JT220K,Digikey,CF14JT220KCT-ND,1,1,1, $0.10 , $0.16 , $0.10 ,,https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/CF14JT220K/1741348 
+R4,Resistor - 150,RES 150 OHM 1/4W 5% AXIAL,Stackpole Electronics Inc,CF14JT150R,Digikey,CF14JT150RCT-ND,1,1,1, $0.10 , $0.16 , $0.10 ,,https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/CF14JT150R/1741294 
+BH,Battery Holder,BATTERY HOLDER COIN 20MM PC PIN,MPD (Memory Protection Devices),BS-7,Digikey,BS-7-ND,2,1,2, $1.62 , $3.24 , $3.24 ,,https://www.digikey.ca/en/products/detail/mpd-memory-protection-devices/BS-7/389447 
+LED,LED,LED RED DIFFUSED 5MM ROUND T/H,Wurth Electronics Inc. ,151051RS11000 ,Digikey,732-5016-ND,1,1,1, $0.25 , $0.25 , $0.25 ,,https://www.digikey.ca/en/products/detail/w%C3%BCrth-elektronik/151051RS11000/4490012 
+6,Light Pipe ,"LIGHTPIPE PNL MT DOME 0.250""",Dialight,51513030250F,Digikey,350-3746-ND,1,1,1, $1.63 , $1.63 , $1.63 ,,https://www.digikey.ca/en/products/detail/dialight/51513030250F/4965201 
+8,RCA Cable,CABLE RCA MALE-FEMALE 2.5M,Assmann WSW Components,AK-AV202,Digikey,AE1403-ND,2,1,2, $7.19 , $14.38 , $14.38 ,,https://www.digikey.ca/product-detail/en/assmann-wsw-components/AK-AV202/AE1403-ND/930189
+BAT,Battery,"Coin Cell Battery, 3V, CR2032",,,Amazon,,2,10,1, $10.99 , $2.20 , $10.99 ,,https://www.amazon.ca/AmazonBasics-Lithium-CR2032-Batteries-10-Pack/dp/B07RXJ4S7Z
+5,Cable Tie,"CBL TIE LOCKING BLK 18LBS 4.06""",TE Connectivity Raychem Cable Protection,2-604771-0,Digikey,A113214-ND,1,1,1, $0.21 , $0.21 , $0.21 ,,https://www.digikey.ca/en/products/detail/te-connectivity-raychem-cable-protection/2-604771-0/1131520 
+4,Screws,"Screw, #4 x 3/8"" Sheet Metal",Serpac,6005,DigiKey,SR6005-ND,6,1,6, $0.68 , $4.08 , $4.08 ,,https://www.digikey.ca/en/products/detail/serpac/6005/307599
+,,,,,,,,,,,,,,
+,3D Printed Parts,,,,,,,,54.6,, $1.27 , $1.27 ,,
+,Part,Description,Filament Type,Filament,Color,,QTY / Device,Mass (g) / Part,Total Mass,$ / kg,$ / Device,Total Estimated Cost,,Link
+1,Hub Top,RTS_Hub_Top,PLA,PLA,Any,,1,15.4,15.4, $25.00 , $0.39 , $0.39 ,,
+2,Hub Base,RTS_Hub_Base,PLA,PLA,Any,,1,17.5,17.5, $25.00 , $0.44 , $0.44 ,,
+7,Case Switch Slider,RTS_Hub_Switch_Slider,PLA,PLA,Any,,1,0.6,0.6, $25.00 , $0.02 , $0.02 ,,
+10,Touch Pad Bottom,RTS_RectangularPad_Base,PLA,PLA,Any,,1,11.4,11.4, $25.00 , $0.29 , $0.29 ,,
+11,Touch Pad Top,RTS_RectangularPad_Top,PLA,PLA,Any,,1,1.7,1.7, $25.00 , $0.04 , $0.04 ,,
+,Touch Pad Bottom,RTS_CircularPad_Base,PLA,PLA,Any,,1,2,2, $25.00 , $0.05 , $0.05 ,,
+,Touch Pad Top,RTS_CircularPad_Top,PLA,PLA,Any,,1,2,2, $25.00 , $0.05 , $0.05 ,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,Custom PCB,,,,,,,,,, $7.40 , $37.00 ,,
+,Part,Description,,,,,QTY / Device,QTY / PKG,PKGs,$/ PKG,$ / Device,Total Estimated Cost,,Link
+PCB_Hub,RTS Hub PCB,Resistive Touch Switch Hub PCB,,,,,1,5,1, $4.00 , $0.80 , $4.00 ,,
+PCB_Touchpad,RTS Touchpad PCB,"Touchpad, Rectangular",,,,,1,5,1, $4.00 , $0.80 , $4.00 ,,
+PCB_Touchpad,Touchpad PCB,"Touchpad, Circular",,,,,1,5,1, $4.00 , $0.80 , $4.00 ,,
+,,Shipping,,,,,1,5,1, $25.00 , $5.00 , $25.00 ,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,Tools,,,,,,,,,,,,,
+,Tool,,,,,,,,,,,,,
+,Flush cutters,,,,,,,,,,,,,
+,Wire strippers,,,,,,,,,,,,,
+,Soldering iron,,,,,,,,,,,,,
+,Solder ,,,,,,,,,,,,,
+,Screwdriver,"Screwdriver, Phillips",,,,,,,,,,,,
+,Alternatives,,,,,,,,,,,,,
+,Part,Description,,Manufacturer,Supplier,,QTY / Device,QTY / PKG,PKGs,$/ PKG,$ / Device,Total Estimated Cost,,Link
+BAT,BAT,"Coin Cell Battery, 3V, CR2032",,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
